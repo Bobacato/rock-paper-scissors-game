@@ -1,1 +1,1 @@
-console.log("Hello, im a working concole.log")
+console.log("Hello, im a working concole.log.")

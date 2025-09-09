@@ -14,9 +14,9 @@ function getComputerChoice() {
     }
 }   
 function getHumanChoice() {
-    humanChoice = (prompt("please choose one, rock, paper or scissors")).toLowerCase
-    if (humanChoice == "rock" || humanChoice == 'paper' || humanChoice == "scissors") {
-        return humanChoice
+    humanChoice = prompt("please choose one, rock, paper or scissors")
+    if (humanChoice == "rock" || humanChoice == 'paper' || humanChoice == "scissors" ){
+        return humanChoice.toLowerCase
 }
     else {
         getHumanChoice()
@@ -24,12 +24,16 @@ function getHumanChoice() {
 }
 
 function playRound(humanChoice, computerChoice){
-
+    outcome = ''
+    humanChoice="rock"
+    computerChoice='rock'
+    switch (outcome){
+        case humanChoice == computerChoice:
+            console.log("its a tie")
+    }
 }
 
-
-//random number *10 / 3
-//  if and else to choose whog ets what
+playRound()
 
 
 getHumanChoice()

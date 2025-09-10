@@ -25,13 +25,18 @@ function getHumanChoice() {
 
 function playRound(humanChoice, computerChoice){
     outcome = ''
-    humanChoice="rock"
-    computerChoice='rock'
     console.log(humanChoice, computerChoice)
-    if (humanChoice === computerChouce){
+    if (humanChoice === computerChoice){
             console.log("its a tie")
-    }else {
-        
+    }
+    else if (humanChoice == "scissors" && computerChoice == "paper" || 
+        humanChoice == "paper" && computerChoice == "rock" ||
+        humanChoice == "scissors" && computerChoice == "paper") {
+            console.log ("you win" , humanChoice, computerChoice)
+
+    }
+    else {
+        console.log("you loose" , humanChoice, computerChoice)
     }
 }
 

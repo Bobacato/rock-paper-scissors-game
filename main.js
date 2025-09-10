@@ -43,4 +43,4 @@ function playRound(humanChoice, computerChoice){
 
 getComputerChoice()
 getHumanChoice()
-playRound()
+playRound(humanChoice, computerChoice)

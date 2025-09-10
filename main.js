@@ -1,5 +1,6 @@
 let humanScore = 0
 let computerScore = 0
+let rounds = 0
 
 function getComputerChoice() {
     number = (Math.floor(Math.random()* 8) + 1)
@@ -33,14 +34,20 @@ function playRound(humanChoice, computerChoice){
         humanChoice == "paper" && computerChoice == "rock" ||
         humanChoice == "scissors" && computerChoice == "paper") {
             console.log ("you win" , humanChoice, computerChoice)
+            return humanScore += 1
 
     }
     else {
         console.log("you loose" , humanChoice, computerChoice)
+        return computerScore += 1
     }
 }
+ 
+while (rounds != 3) {
 
-
-getComputerChoice()
-getHumanChoice()
-playRound(humanChoice, computerChoice)
+    getComputerChoice()
+    getHumanChoice()
+    
+    playRound(humanChoice, computerChoice)
+    console.log(humanScore, computerScore)
+    rounds += 1}

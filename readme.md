@@ -1,9 +1,12 @@
 Rock vs. Rock 
-Rock vs. Paper, 
-Rock vs. Scissors, 
-Paper vs. Rock, 
-Paper vs. Paper, 
-Paper vs. Scissors, 
-Scissors vs. Rock, 
-Scissors vs. Paper, 
+Paper vs. Paper
 and Scissors vs. Scissors
+
+Rock vs. Paper,
+Paper vs. Rock, 
+
+Rock vs. Scissors, 
+Scissors vs. Rock,
+, 
+Paper vs. Scissors, 
+Scissors vs. Paper, 

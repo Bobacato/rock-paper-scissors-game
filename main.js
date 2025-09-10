@@ -43,7 +43,7 @@ function playRound(humanChoice, computerChoice){
     }
 }
  
-while (rounds != 3) {
+while (rounds != 5) {
 
     getComputerChoice()
     getHumanChoice()
@@ -51,3 +51,13 @@ while (rounds != 3) {
     playRound(humanChoice, computerChoice)
     console.log(`your score is ${humanScore} the computers score is ${computerScore}`)
     rounds += 1}
+
+    if (humanScore > computerScore) {
+        console.log("You win!")
+    }
+    else if (humanScore < computerSore) {
+        console.log("you loose")
+    }
+    else{
+        console.log("its a tie!")
+    }

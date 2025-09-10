@@ -27,14 +27,15 @@ function playRound(humanChoice, computerChoice){
     outcome = ''
     humanChoice="rock"
     computerChoice='rock'
-    switch (outcome){
-        case humanChoice == computerChoice:
+    console.log(humanChoice, computerChoice)
+    if (humanChoice === computerChouce){
             console.log("its a tie")
+    }else {
+        
     }
 }
 
-playRound()
 
-
+getComputerChoice()
 getHumanChoice()
-console.log(humanChoice)
+playRound()

@@ -33,13 +33,13 @@ function playRound(humanChoice, computerChoice){
     else if (humanChoice == "scissors" && computerChoice == "paper" || 
         humanChoice == "paper" && computerChoice == "rock" ||
         humanChoice == "scissors" && computerChoice == "paper") {
-            console.log ("you win, the computer chose" ,computerChoice)
-            return humanScore += 1
+            console.log ("you win, the computer chose" , computerChoice)
+            return humanScore++ 
 
     }
     else {
         console.log("you loose this round! the, computer chose" , computerChoice)
-        return computerScore += 1
+        return computerScore++
     }
 }
  
@@ -55,7 +55,7 @@ while (rounds != 5) {
     if (humanScore > computerScore) {
         console.log("You win!")
     }
-    else if (humanScore < computerSore) {
+    else if (humanScore < computerScore) {
         console.log("you loose")
     }
     else{
